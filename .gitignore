@@ -1,0 +1,11 @@
+# Test material: probe scripts plus ~1.8 GB of downloaded sample video.
+# Never published (package.json "files" whitelists what ships), but keep it out
+# of git as well.
+spike/
+.npm-cache/
+node_modules/
+*.tgz
+
+# Never commit anything that could hold credentials or session data.
+credential.json
+client.log

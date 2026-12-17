@@ -1,0 +1,60 @@
+{
+  "name": "@magic_01/dsh-study",
+  "version": "0.7.2",
+  "description": "DSH study panel: play Bilibili and local videos, take timestamped notes beside the video, turn any frame into a note with one click (ffmpeg capture + vision model), read PDFs and slides with highlights and annotations.",
+  "license": "MIT",
+  "author": "magic_01",
+  "homepage": "https://www.npmjs.com/package/@magic_01/dsh-study",
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "bilibili",
+    "study",
+    "notes",
+    "pdf",
+    "annotations",
+    "ffmpeg",
+    "vision"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "vendor",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md"
+  ],
+  "devDependencies": {
+    "pdfjs-dist": "6.5.438"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

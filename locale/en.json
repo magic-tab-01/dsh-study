@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "Study",
+    "description": "A left-sidebar study panel: play Bilibili and local videos, keep timestamped notes beside them, turn any frame into a note with one click (ffmpeg capture + vision model), and read documents — PDFs and slides support highlights, annotations and notes.",
+    "detail": "docs/DETAIL.md"
+  },
+  "title": "Study",
+  "description": "A left-sidebar study panel: play Bilibili and local videos, keep timestamped notes, turn any frame into a note, and read PDFs and slides with highlights, annotations and notes."
+}

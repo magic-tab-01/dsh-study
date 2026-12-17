@@ -1,0 +1,16 @@
+- insert:
+    - id: dsh-study
+      name: '@magic_01/dsh-study'
+      config:
+        sessdata: ''
+        ffmpeg: ffmpeg
+        # 0 keeps the captured frame at the source resolution.
+        frameWidth: 0
+        # png = lossless original frame, jpeg = near-lossless and smaller.
+        frameFormat: png
+        # poppler's pdftoppm, used to render PDF pages.
+        pdftoppm: pdftoppm
+        docsRoot: ''
+        vision:
+          provider: ''
+          model: ''
