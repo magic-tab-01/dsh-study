@@ -1,10 +1,18 @@
 {
   "name": "@magic_01/dsh-study",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "description": "DSH study panel: play Bilibili and local videos, take timestamped notes beside the video, turn any frame into a note with one click (ffmpeg capture + vision model), read PDFs and slides with highlights and annotations.",
   "license": "MIT",
   "author": "magic_01",
-  "homepage": "https://www.npmjs.com/package/@magic_01/dsh-study",
+  "homepage": "https://github.com/magic-tab-01/dsh-study",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/magic-tab-01/dsh-study.git"
+  },
+  "bugs": {
+    "url": "https://github.com/magic-tab-01/dsh-study/issues",
+    "email": "magic_01@139.com"
+  },
   "type": "module",
   "keywords": [
     "dsh",

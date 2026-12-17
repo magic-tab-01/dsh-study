@@ -2,6 +2,8 @@
 
 DSH 左侧栏「学习」插件：**B站视频 + 本地视频 + 文档 + PDF/幻灯片阅读**，边看边记笔记，一键把画面变成笔记。
 
+源码与问题反馈：[github.com/magic-tab-01/dsh-study](https://github.com/magic-tab-01/dsh-study)
+
 ## 它能做什么
 
 - **左侧栏入口**：主区域整页替换成学习面板，与「插件」「自动化任务」同级
